@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Semana del Pique Macho en La Paz! | Reserva tu Experiencia Culinaria</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="hero-section">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>¡Prepárate para la Explosión de Sabor!</h1>
+                <h2>La Semana del Pique Macho Llega a La Paz.</h2>
+                <p>Del **[Fecha Inicio]** al **[Fecha Fin]** en [Lugar del Evento]. Vive la tradición boliviana como nunca antes.</p>
+                
+                <a href="#reserva-form" class="cta-button primary-cta">¡Quiero mi Pique Macho! Reservar Ahora</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="info-section">
+        <div class="info-container">
+            <div class="info-item">
+                <i class="fas fa-calendar-alt"></i>
+                <h3>Fechas Inolvidables</h3>
+                <p>Del **[Fecha Inicio]** al **[Fecha Fin]** de [Mes y Año]. Marca tu calendario y no te lo pierdas.</p>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Ubicación Perfecta</h3>
+                <p>Disfruta en el corazón de La Paz, en **[Nombre del Lugar/Salón]**, [Dirección Exacta].</p>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-utensils"></i>
+                <h3>Sabor Auténtico</h3>
+                <p>Los mejores chefs y restaurantes de la ciudad compitiendo por el mejor Pique Macho. ¡Premios y sorpresas!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <h2>Un Festival de Colores y Sabores</h2>
+        <div class="gallery-grid">
+            <img src="pique-macho-1.jpg" alt="Pique Macho tradicional">
+            <img src="pique-macho-2.jpg" alt="Ingredientes frescos del Pique Macho">
+            <img src="pique-macho-3.jpg" alt="Gente disfrutando de la comida">
+            <img src="pique-macho-4.jpg" alt="Pique Macho con bebida típica">
+        </div>
+        <p class="gallery-note">¡Recrea estas imágenes con fotos reales y deliciosas!</p>
+    </section>
+
+    <section class="highlights-section">
+        <h2>¿Qué te espera en la Semana del Pique Macho?</h2>
+        <div class="highlights-grid">
+            <div class="highlight-item">
+                <i class="fas fa-award"></i>
+                <h3>Concurso "El Mejor Pique"</h3>
+                <p>¡Vota por tu Pique Macho favorito y sé parte de la elección del campeón!</p>
+            </div>
+            <div class="highlight-item">
+                <i class="fas fa-music"></i>
+                <h3>Música en Vivo</h3>
+                <p>Ambiente festivo con grupos folclóricos y música moderna para disfrutar cada bocado.</p>
+            </div>
+            <div class="highlight-item">
+                <i class="fas fa-beer-mug-empty"></i>
+                <h3>Bebidas Tradicionales</h3>
+                <p>Acompaña tu Pique Macho con las mejores cervezas artesanales y refrescos locales.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section id="reserva-form" class="reservation-section">
+        <div class="form-container">
+            <h2>¡Reserva Tu Lugar y Evita Filas!</h2>
+            <p>Asegura tu entrada y vive la experiencia culinaria más grande de La Paz.</p>
+            <form action="#" method="POST">
+                <input type="text" name="nombre" placeholder="Nombre Completo" required>
+                <input type="email" name="email" placeholder="Correo Electrónico" required>
+                <input type="tel" name="whatsapp" placeholder="Teléfono / WhatsApp" required>
+                
+                <label for="cantidad">Cantidad de Entradas/Personas:</label>
+                <input type="number" id="cantidad" name="cantidad" min="1" value="1" required>
+
+                <label for="fecha">Día Preferido de Visita:</label>
+                <select id="fecha" name="fecha">
+                    <option value="dia1">[Día 1: Fecha]</option>
+                    <option value="dia2">[Día 2: Fecha]</option>
+                    <option value="dia3">[Día 3: Fecha]</option>
+                    <option value="cualquiera">Cualquier día</option>
+                </select>
+
+                <button type="submit" class="cta-button form-cta">Reservar Mis Entradas Ahora</button>
+            </form>
+            <p class="privacy-note">Tu reserva es segura. Recibirás una confirmación por WhatsApp.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Semana del Pique Macho. Todos los derechos reservados.</p>
+        <p>Contacto: [Tu Teléfono/WhatsApp] | [Tu Email]</p>
+    </footer>
+
+</body>
+</html>
